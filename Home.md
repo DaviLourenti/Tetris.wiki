@@ -7,3 +7,4 @@ Falando **sobre o desenvolvimento do jogo**. _Primeiro_ eu peço desculpas pelas
 ### Vou tentar me manter mais ativo por aqui, então agradeço contribuições e outros tipos de interações.
 `print("Seja bem vindo!")`
 
+
